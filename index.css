@@ -1,0 +1,73 @@
+body{
+    background-color: rgb(54, 51, 51);
+    color: white;
+}
+.content2{
+    margin-left: 10%;
+}
+.content3{
+    margin-left: 10%;
+}
+.content4 img{
+    margin-left: 65%;
+    margin-top: -15%;
+    border-radius: 1000px;
+}
+.content5 img{
+    margin-left: 10%;
+    border-radius: 10px;
+}
+.content5{
+    margin-left: 5%;
+  
+}
+
+.content6 {
+    margin-left: 30%;
+    padding: 50px;
+}
+.content7 {
+    margin-left: 30%;
+    padding: 50px;
+}
+button{
+    padding: 10px;
+    width: 200px;
+    border-radius: 10px;
+   
+}
+button:hover{
+    background-color: aqua;
+    font-size: 16px;
+}
+h2{
+    color: blue;
+}
+h5{
+    font-size: x-large;
+}
+.content8 {
+    margin-left: 30%;
+    padding: 50px;
+    padding-bottom: 10px;  
+    width: 40px;
+    height: 250px;
+    padding: 10px; 
+}
+
+
+.content8 > input{
+    padding-right: 250px;
+    border: 3px solid blue;
+    height: 50px;
+}
+.content8 > textarea{
+    padding-right: 260px;
+    border: 3px solid blue;
+    height: 50px;
+}
+
+
+#navbarSupportedContent{
+    padding-left: 40%;
+}
